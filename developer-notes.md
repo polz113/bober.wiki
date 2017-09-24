@@ -1,4 +1,4 @@
-h1. Project structure
+# Project structure
 
 The competition system consists of multiple Django applications. An up-to-date overview can be found
 [here](https://github.com/polz113/bober/tree/master/django/bober).
