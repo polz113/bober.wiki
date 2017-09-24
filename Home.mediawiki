@@ -1,5 +1,5 @@
 Welcome to the bober wiki!
 
-Sometime in the future, it may contain [[user instruction]].
+Sometime in the future, it may contain [[user instructions]].
 
 Currently, only [[developer notes]] are available.
